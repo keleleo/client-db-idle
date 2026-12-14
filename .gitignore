@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+session*.json
+sessao*.json
+sessions/
+sessoes/
+*.har
+*.log
+tmp/
+coverage/
+benchmarks/benchmark.json

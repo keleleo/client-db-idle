@@ -1,0 +1,24 @@
+{
+  "pontosPorNivel": 1000,
+  "niveis": 30,
+  "sagas": [
+    {
+      "id": "saga-1",
+      "bilhetes": [
+        {
+          "nivel": 19,
+          "trilha": "free"
+        }
+      ]
+    },
+    {
+      "id": "saga-2",
+      "bilhetes": [
+        {
+          "nivel": 15,
+          "trilha": "free"
+        }
+      ]
+    }
+  ]
+}

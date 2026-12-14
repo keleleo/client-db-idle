@@ -1,0 +1,43 @@
+Dragon Ball Idle — cliente mínimo
+Uso: node src/cli.mjs [--sessao ARQUIVO] [--mapa ID]
+Sem --mapa, retoma a última atividade salva na sessão.
+Opções: --ajuda, --mapas, --importar-sessao, --diagnostico, --observar,
+--assumir.
+Comandos durante a execução:
+  farm-esferas              Farm diário de esferas; apaga o mapa fixo salvo
+  level-farm                Farm no maior mapa liberado
+  mapa ID ou NOME            Define mapa fixo
+  set-capsula ID             cap-comum, cap-media, cap-grande, cap-lendaria
+  captura-regra REGRA         boss, spirit, boss,spirit ou all (qualquer inimigo)
+  status / drops             Consulta estado / itens recebidos
+  pausar-captura / ativar-captura
+  sair
+  trade NOME                Envia itens e personagens livres, sem moedas
+  trade-money NOME          Envia zeni e Dragon Coins (reserva 1 milhão de zeni)
+  trade-r NOME              Recebe recursos
+  ls-t / ls-p                Lista equipe / personagens
+  e-q / u-q / s-p ID ou NOME  Equipa / desequipa / seleciona principal
+Captura funciona junto ao farm de esferas, de level ou de mapa fixo.
+Mapa e level-farm desativam esferas. Não há status periódico.
+
+Início: .\executar.cmd --sessao sessao-conta1.json
+Primeiro acesso: --importar-sessao; faça login no site oficial e copie o cabeçalho Cookie de GET /player no DevTools. Cole somente no terminal (entrada oculta). Feche a aba do jogo antes de iniciar.
+A sessão contém credenciais privadas. Não compartilhe o arquivo.
+
+Exemplo: digite farm-esferas, depois set-capsula cap-grande e captura-regra spirit.
+Para upar com captura: level-farm e captura-regra boss,spirit.
+Para voltar a mapa fixo: mapa h03.
+As configurações são salvas em atividade no arquivo de sessão após cada comando e ao sair.
+Os modos esferas e level não salvam um mapa fixo; o destino é recalculado ao reconectar.
+Se o servidor recusar o mapa diário por nível da conta, esferas continua no maior
+mapa liberado para upar. Retorna automaticamente ao diário quando ele for liberado
+ou acompanha a mudança do alvo diário. Recusas por outros motivos encerram o cliente.
+Pausar captura mantém o combate no servidor.
+Com captura ativa e estoque zerado, compra automaticamente 500 unidades da cápsula
+selecionada. Não compra com captura pausada. Se a loja recusar (por exemplo, saldo
+insuficiente), aguarda pelo menos 60 segundos antes de tentar novamente.
+A recusa "Você não tem essa cápsula" também aciona a reposição sem pausar a
+captura. Não há limite de compras: cada novo lote é comprado somente depois de
+acabar o anterior, com no máximo 500 cápsulas por compra.
+O log de captura mostra somente os sucessos; tentativas e falhas continuam nos
+contadores de status. ls-p mostra também a raridade de cada personagem.

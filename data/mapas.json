@@ -1,0 +1,569 @@
+[
+  {
+    "id": "h01",
+    "nome": "Saibaman",
+    "regiao": "Terra",
+    "nivelMinimo": 1,
+    "nivelMaximo": 6
+  },
+  {
+    "id": "h155",
+    "nome": "Mestre Kame",
+    "regiao": "Terra",
+    "nivelMinimo": 7,
+    "nivelMaximo": 13
+  },
+  {
+    "id": "h156",
+    "nome": "Princesa Serpente",
+    "regiao": "Terra",
+    "nivelMinimo": 14,
+    "nivelMaximo": 20
+  },
+  {
+    "id": "h140",
+    "nome": "Toma",
+    "regiao": "Terra",
+    "nivelMinimo": 21,
+    "nivelMaximo": 26
+  },
+  {
+    "id": "h141",
+    "nome": "Fasha",
+    "regiao": "Terra",
+    "nivelMinimo": 27,
+    "nivelMaximo": 33
+  },
+  {
+    "id": "h152",
+    "nome": "Bardock",
+    "regiao": "Terra",
+    "nivelMinimo": 34,
+    "nivelMaximo": 40
+  },
+  {
+    "id": "h02",
+    "nome": "Raditz",
+    "regiao": "Terra",
+    "nivelMinimo": 41,
+    "nivelMaximo": 46
+  },
+  {
+    "id": "h102",
+    "nome": "Nappa (Armadura)",
+    "regiao": "Terra",
+    "nivelMinimo": 47,
+    "nivelMaximo": 53
+  },
+  {
+    "id": "h85",
+    "nome": "Turles",
+    "regiao": "Terra",
+    "nivelMinimo": 54,
+    "nivelMaximo": 60
+  },
+  {
+    "id": "h120",
+    "nome": "Chaos",
+    "regiao": "Terra",
+    "nivelMinimo": 61,
+    "nivelMaximo": 66
+  },
+  {
+    "id": "h153",
+    "nome": "Lord Slug",
+    "regiao": "Terra",
+    "nivelMinimo": 67,
+    "nivelMaximo": 73
+  },
+  {
+    "id": "h164",
+    "nome": "Garlic Jr.",
+    "regiao": "Terra",
+    "nivelMinimo": 74,
+    "nivelMaximo": 80
+  },
+  {
+    "id": "h169",
+    "nome": "Vovô Gohan",
+    "regiao": "Terra",
+    "nivelMinimo": 81,
+    "nivelMaximo": 86
+  },
+  {
+    "id": "h08",
+    "nome": "Freeza 1ª Forma",
+    "regiao": "Planeta Namek",
+    "nivelMinimo": 87,
+    "nivelMaximo": 93
+  },
+  {
+    "id": "h157",
+    "nome": "Zarbon",
+    "regiao": "Planeta Namek",
+    "nivelMinimo": 94,
+    "nivelMaximo": 100
+  },
+  {
+    "id": "h86",
+    "nome": "Cooler",
+    "regiao": "Planeta Namek",
+    "nivelMinimo": 101,
+    "nivelMaximo": 106
+  },
+  {
+    "id": "h87",
+    "nome": "King Cold",
+    "regiao": "Planeta Namek",
+    "nivelMinimo": 107,
+    "nivelMaximo": 113
+  },
+  {
+    "id": "h126",
+    "nome": "Capitão Ginyu",
+    "regiao": "Planeta Namek",
+    "nivelMinimo": 114,
+    "nivelMaximo": 120
+  },
+  {
+    "id": "h142",
+    "nome": "Sorbet",
+    "regiao": "Planeta Namek",
+    "nivelMinimo": 121,
+    "nivelMaximo": 126
+  },
+  {
+    "id": "h154",
+    "nome": "Paragas",
+    "regiao": "Planeta Namek",
+    "nivelMinimo": 127,
+    "nivelMaximo": 133
+  },
+  {
+    "id": "h94",
+    "nome": "Broly 2ª Forma",
+    "regiao": "Planeta Namek",
+    "nivelMinimo": 134,
+    "nivelMaximo": 140
+  },
+  {
+    "id": "h165",
+    "nome": "Burter",
+    "regiao": "Planeta Namek",
+    "nivelMinimo": 141,
+    "nivelMaximo": 146
+  },
+  {
+    "id": "h03",
+    "nome": "Kuririn",
+    "regiao": "Ilha dos Androides",
+    "nivelMinimo": 147,
+    "nivelMaximo": 153
+  },
+  {
+    "id": "h101",
+    "nome": "Tenshinhan",
+    "regiao": "Ilha dos Androides",
+    "nivelMinimo": 154,
+    "nivelMaximo": 160
+  },
+  {
+    "id": "h04",
+    "nome": "Piccolo",
+    "regiao": "Ilha dos Androides",
+    "nivelMinimo": 161,
+    "nivelMaximo": 166
+  },
+  {
+    "id": "h158",
+    "nome": "Dr. Maki Gero",
+    "regiao": "Ilha dos Androides",
+    "nivelMinimo": 167,
+    "nivelMaximo": 173
+  },
+  {
+    "id": "h159",
+    "nome": "Androide 19",
+    "regiao": "Ilha dos Androides",
+    "nivelMinimo": 174,
+    "nivelMaximo": 180
+  },
+  {
+    "id": "h143",
+    "nome": "Androide 14",
+    "regiao": "Ilha dos Androides",
+    "nivelMinimo": 181,
+    "nivelMaximo": 186
+  },
+  {
+    "id": "h17",
+    "nome": "Androide 16",
+    "regiao": "Ilha dos Androides",
+    "nivelMinimo": 187,
+    "nivelMaximo": 193
+  },
+  {
+    "id": "h123",
+    "nome": "Cell Jr.",
+    "regiao": "Ilha dos Androides",
+    "nivelMinimo": 194,
+    "nivelMaximo": 200
+  },
+  {
+    "id": "h100",
+    "nome": "Yamcha",
+    "regiao": "Torneio Mundial",
+    "nivelMinimo": 201,
+    "nivelMaximo": 206
+  },
+  {
+    "id": "h127",
+    "nome": "Mr. Satan",
+    "regiao": "Torneio Mundial",
+    "nivelMinimo": 207,
+    "nivelMaximo": 213
+  },
+  {
+    "id": "h103",
+    "nome": "Goten",
+    "regiao": "Torneio Mundial",
+    "nivelMinimo": 214,
+    "nivelMaximo": 220
+  },
+  {
+    "id": "h124",
+    "nome": "Trunks Kid",
+    "regiao": "Torneio Mundial",
+    "nivelMinimo": 221,
+    "nivelMaximo": 226
+  },
+  {
+    "id": "h110",
+    "nome": "Pan",
+    "regiao": "Torneio Mundial",
+    "nivelMinimo": 227,
+    "nivelMaximo": 233
+  },
+  {
+    "id": "h166",
+    "nome": "Videl",
+    "regiao": "Torneio Mundial",
+    "nivelMinimo": 234,
+    "nivelMaximo": 240
+  },
+  {
+    "id": "h167",
+    "nome": "Bra",
+    "regiao": "Torneio Mundial",
+    "nivelMinimo": 241,
+    "nivelMaximo": 246
+  },
+  {
+    "id": "h144",
+    "nome": "Yamu",
+    "regiao": "Planeta Sagrado Kaioshin",
+    "nivelMinimo": 247,
+    "nivelMaximo": 253
+  },
+  {
+    "id": "h129",
+    "nome": "Dabura",
+    "regiao": "Planeta Sagrado Kaioshin",
+    "nivelMinimo": 254,
+    "nivelMaximo": 260
+  },
+  {
+    "id": "h128",
+    "nome": "Kibito Kai",
+    "regiao": "Planeta Sagrado Kaioshin",
+    "nivelMinimo": 261,
+    "nivelMaximo": 266
+  },
+  {
+    "id": "h160",
+    "nome": "Paikuhan",
+    "regiao": "Planeta Sagrado Kaioshin",
+    "nivelMinimo": 267,
+    "nivelMaximo": 273
+  },
+  {
+    "id": "h36",
+    "nome": "Majin Buu",
+    "regiao": "Planeta Sagrado Kaioshin",
+    "nivelMinimo": 274,
+    "nivelMaximo": 280
+  },
+  {
+    "id": "h98",
+    "nome": "Janemba",
+    "regiao": "Planeta Sagrado Kaioshin",
+    "nivelMinimo": 281,
+    "nivelMaximo": 286
+  },
+  {
+    "id": "h99",
+    "nome": "Uub (Kid)",
+    "regiao": "Planeta Sagrado Kaioshin",
+    "nivelMinimo": 287,
+    "nivelMaximo": 293
+  },
+  {
+    "id": "h168",
+    "nome": "Supremo Kaioshin",
+    "regiao": "Planeta Sagrado Kaioshin",
+    "nivelMinimo": 294,
+    "nivelMaximo": 300
+  },
+  {
+    "id": "h51",
+    "nome": "Cabba",
+    "regiao": "Torneio dos Universos",
+    "nivelMinimo": 301,
+    "nivelMaximo": 306
+  },
+  {
+    "id": "h55",
+    "nome": "Caulifla",
+    "regiao": "Torneio dos Universos",
+    "nivelMinimo": 307,
+    "nivelMaximo": 313
+  },
+  {
+    "id": "h57",
+    "nome": "Hit",
+    "regiao": "Torneio dos Universos",
+    "nivelMinimo": 314,
+    "nivelMaximo": 320
+  },
+  {
+    "id": "h12",
+    "nome": "Goku",
+    "regiao": "Torneio dos Universos",
+    "nivelMinimo": 321,
+    "nivelMaximo": 326
+  },
+  {
+    "id": "h06",
+    "nome": "Vegeta",
+    "regiao": "Torneio dos Universos",
+    "nivelMinimo": 327,
+    "nivelMaximo": 333
+  },
+  {
+    "id": "h81",
+    "nome": "Toppo",
+    "regiao": "Reino dos Deuses",
+    "nivelMinimo": 334,
+    "nivelMaximo": 340
+  },
+  {
+    "id": "h76",
+    "nome": "Zamasu",
+    "regiao": "Reino dos Deuses",
+    "nivelMinimo": 341,
+    "nivelMaximo": 346
+  },
+  {
+    "id": "h145",
+    "nome": "Jaco",
+    "regiao": "Reino dos Deuses",
+    "nivelMinimo": 347,
+    "nivelMaximo": 353
+  },
+  {
+    "id": "h146",
+    "nome": "Merus",
+    "regiao": "Reino dos Deuses",
+    "nivelMinimo": 354,
+    "nivelMaximo": 360
+  },
+  {
+    "id": "h161",
+    "nome": "Androide 7-3",
+    "regiao": "Reino dos Deuses",
+    "nivelMinimo": 361,
+    "nivelMaximo": 366
+  },
+  {
+    "id": "h134",
+    "nome": "Moro (1ª Forma)",
+    "regiao": "Reino dos Deuses",
+    "nivelMinimo": 367,
+    "nivelMaximo": 373
+  },
+  {
+    "id": "h130",
+    "nome": "Whis",
+    "regiao": "Reino dos Deuses",
+    "nivelMinimo": 374,
+    "nivelMaximo": 380
+  },
+  {
+    "id": "h59",
+    "nome": "Bills",
+    "regiao": "Reino dos Deuses",
+    "nivelMinimo": 381,
+    "nivelMaximo": 386
+  },
+  {
+    "id": "h19",
+    "nome": "Androide 18",
+    "regiao": "Linha do Tempo Alterada",
+    "nivelMinimo": 387,
+    "nivelMaximo": 393
+  },
+  {
+    "id": "h40",
+    "nome": "Gohan Adulto",
+    "regiao": "Linha do Tempo Alterada",
+    "nivelMinimo": 394,
+    "nivelMaximo": 400
+  },
+  {
+    "id": "h28",
+    "nome": "Cell Imperfeito",
+    "regiao": "Linha do Tempo Alterada",
+    "nivelMinimo": 401,
+    "nivelMaximo": 406
+  },
+  {
+    "id": "h74",
+    "nome": "Goku Black 2",
+    "regiao": "Linha do Tempo Alterada",
+    "nivelMinimo": 407,
+    "nivelMaximo": 413
+  },
+  {
+    "id": "h162",
+    "nome": "Androide 21",
+    "regiao": "Linha do Tempo Alterada",
+    "nivelMinimo": 414,
+    "nivelMaximo": 420
+  },
+  {
+    "id": "h147",
+    "nome": "Gamma 2",
+    "regiao": "Linha do Tempo Alterada",
+    "nivelMinimo": 421,
+    "nivelMaximo": 426
+  },
+  {
+    "id": "h49",
+    "nome": "Frost 1ª Forma",
+    "regiao": "Torneio do Poder",
+    "nivelMinimo": 427,
+    "nivelMaximo": 433
+  },
+  {
+    "id": "h53",
+    "nome": "Kale",
+    "regiao": "Torneio do Poder",
+    "nivelMinimo": 434,
+    "nivelMaximo": 440
+  },
+  {
+    "id": "h148",
+    "nome": "Sankakuu",
+    "regiao": "Torneio do Poder",
+    "nivelMinimo": 441,
+    "nivelMaximo": 446
+  },
+  {
+    "id": "h149",
+    "nome": "Saonel",
+    "regiao": "Torneio do Poder",
+    "nivelMinimo": 447,
+    "nivelMaximo": 453
+  },
+  {
+    "id": "h132",
+    "nome": "Dyspo",
+    "regiao": "Torneio do Poder",
+    "nivelMinimo": 454,
+    "nivelMaximo": 460
+  },
+  {
+    "id": "h150",
+    "nome": "Anilaza",
+    "regiao": "Torneio do Poder",
+    "nivelMinimo": 461,
+    "nivelMaximo": 466
+  },
+  {
+    "id": "h18",
+    "nome": "Androide 17",
+    "regiao": "Torneio do Poder",
+    "nivelMinimo": 467,
+    "nivelMaximo": 473
+  },
+  {
+    "id": "h82",
+    "nome": "Jiren",
+    "regiao": "Torneio do Poder",
+    "nivelMinimo": 474,
+    "nivelMaximo": 480
+  },
+  {
+    "id": "h108",
+    "nome": "Baby",
+    "regiao": "Lendas",
+    "nivelMinimo": 481,
+    "nivelMaximo": 486
+  },
+  {
+    "id": "h117",
+    "nome": "Kamba SSJ3",
+    "regiao": "Lendas",
+    "nivelMinimo": 487,
+    "nivelMaximo": 493
+  },
+  {
+    "id": "h118",
+    "nome": "Li Shenlong",
+    "regiao": "Lendas",
+    "nivelMinimo": 494,
+    "nivelMaximo": 500
+  },
+  {
+    "id": "h138",
+    "nome": "San Shenlong",
+    "regiao": "Lendas",
+    "nivelMinimo": 501,
+    "nivelMaximo": 506
+  },
+  {
+    "id": "h119",
+    "nome": "Suu Shenlong",
+    "regiao": "Lendas",
+    "nivelMinimo": 507,
+    "nivelMaximo": 513
+  },
+  {
+    "id": "h139",
+    "nome": "Ryuu Shenlong",
+    "regiao": "Lendas",
+    "nivelMinimo": 514,
+    "nivelMaximo": 520
+  },
+  {
+    "id": "h163",
+    "nome": "Majin Kuu",
+    "regiao": "Lendas",
+    "nivelMinimo": 521,
+    "nivelMaximo": 526
+  },
+  {
+    "id": "h151",
+    "nome": "Gas",
+    "regiao": "Lendas",
+    "nivelMinimo": 527,
+    "nivelMaximo": 533
+  },
+  {
+    "id": "h135",
+    "nome": "Granolah",
+    "regiao": "Lendas",
+    "nivelMinimo": 534,
+    "nivelMaximo": 540
+  }
+]

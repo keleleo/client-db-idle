@@ -1,0 +1,23 @@
+{
+  "name": "dragonball-idle-minimal-client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/cli.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "probe": "node src/cli.mjs --diagnostico",
+    "benchmark": "node benchmarks/benchmark.mjs",
+    "gerar:catalogo": "node scripts/catalogo.mjs",
+    "gerar:radar": "node scripts/radar-referencia.mjs"
+  },
+  "dependencies": {
+    "socket.io-client": "4.8.4"
+  },
+  "devDependencies": {
+    "socket.io": "4.8.4"
+  }
+}
